@@ -60,6 +60,7 @@ export default {
     {name: "Semester at Sea", path: "/projects/semester-at-sea"},
     {name: "Summr strategy", path: "/projects/summr-strategy"},
     {name: "BasisWatch", path: "/projects/basiswatch"},
+    {name: "C++ option pricer", path: "/projects/cpp-option-pricer"},
     {name: "Research", path: "/research"},
     {name: "About", path: "/about"}
   ]

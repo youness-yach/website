@@ -86,7 +86,7 @@ The planner chose all five tools in 120 cases out of 120, so it behaved like a c
 
 The project was built in French; the repository holds the original and a full English translation, each runnable on its own.
 
-<div class="pager"><a href="/projects/summr-strategy">← Summr strategy</a><a href="/quantitative-finance/geometry-of-risk/">Next: The Geometry of Risk →</a></div>
+<div class="pager"><a href="/projects/summr-strategy">← Summr strategy</a><a href="/projects/cpp-option-pricer">Next: C++ option pricer →</a></div>
 
 </div>
 </div>

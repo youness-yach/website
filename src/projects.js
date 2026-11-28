@@ -11,7 +11,9 @@ export const topics = [
       {title: "The Geometry of Risk", href: "/quantitative-finance/geometry-of-risk/", kind: "Independent research · SSRN paper",
        summary: "A four-layer framework that flags systemic stress across 9 global asset classes."},
       {title: "Regime-conditional leveraged-ETF strategy", href: "/projects/summr-strategy", kind: "Professional work · Summr Capital",
-       summary: "A weekly strategy that holds leveraged exposure only when a regime read favours it."}
+       summary: "A weekly strategy that holds leveraged exposure only when a regime read favours it."},
+      {title: "C++ option pricer", href: "/projects/cpp-option-pricer", kind: "QuantNet / Baruch C++ certificate",
+       summary: "European and perpetual American options in C++20, with Greeks, parity and 58 passing checks."}
     ]
   },
   {
