@@ -72,7 +72,7 @@ This is not a higher-return strategy. Its 14.6% compound return is in line with 
 
 <div class="role"><b>My role:</b> I designed and backtested the strategy in Python at Summr Capital Management. The code and full research paper are not public.</div>
 
-<div class="pager"><a href="/projects/semester-at-sea">← Semester at Sea</a><a href="/quantitative-finance/geometry-of-risk/">Next: The Geometry of Risk →</a></div>
+<div class="pager"><a href="/projects/semester-at-sea">← Semester at Sea</a><a href="/projects/basiswatch">Next: BasisWatch →</a></div>
 
 </div>
 </div>

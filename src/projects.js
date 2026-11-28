@@ -24,6 +24,13 @@ export const topics = [
     ]
   },
   {
+    name: "AI agents",
+    projects: [
+      {title: "BasisWatch", href: "/projects/basiswatch", kind: "Independent project · LLM agent",
+       summary: "An agent that classifies token-versus-stock price gaps, checked by rules in code and a human."}
+    ]
+  },
+  {
     name: "Data and BI",
     projects: [
       {title: "Marriott labour analytics and audit", href: "/projects/labor-analytics", kind: "Hult MSc coursework",

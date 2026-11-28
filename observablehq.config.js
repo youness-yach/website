@@ -59,6 +59,7 @@ export default {
     {name: "CPI forecasting", path: "/projects/cpi-forecasting"},
     {name: "Semester at Sea", path: "/projects/semester-at-sea"},
     {name: "Summr strategy", path: "/projects/summr-strategy"},
+    {name: "BasisWatch", path: "/projects/basiswatch"},
     {name: "Research", path: "/research"},
     {name: "About", path: "/about"}
   ]
