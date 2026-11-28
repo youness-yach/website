@@ -51,6 +51,30 @@ title: Youness Yachruti · Quantitative research and data science
 <section id="work">
 <div class="section-head"><h2>Selected work</h2><p>Five projects with public code and data, plus one professional strategy shown as a summary.</p></div>
 <div class="cards">
+<a class="card" href="/projects/basiswatch">
+<div class="thumb"><img class="" src="./assets/fig/basiswatch/cost_by_configuration.png" alt="Average cost per real snapshot for the agent loop, the planner variant and the fixed tool sequence" loading="lazy"></div>
+<div class="body">
+<div class="kind">Independent project · LLM agent</div>
+<h3>BasisWatch</h3>
+<p class="sum">An agent that classifies token-versus-stock price gaps, checked by rules in code and a human.</p>
+<div class="result">100% accuracy on 50 real and 10 synthetic snapshots · $0.00044 per snapshot</div>
+<div class="skillrow"><span>Methods</span><div class="chips"><span class="chip m">Tool use</span><span class="chip m">Human in the loop</span><span class="chip m">Schema validation</span><span class="chip m">Pre-registered eval</span></div></div>
+<div class="skillrow"><span>Tools</span><div class="chips"><span class="chip">Python</span><span class="chip">Claude</span><span class="chip">LangGraph</span><span class="chip">Pydantic</span></div></div>
+<div class="cta">Read the project →</div>
+</div>
+</a>
+<a class="card" href="/projects/cpp-option-pricer">
+<div class="thumb"><img class="" src="./assets/fig/cpp/call_put_mesh.png" alt="European call and put prices over a mesh of spot prices" loading="lazy"></div>
+<div class="body">
+<div class="kind">QuantNet / Baruch C++ certificate</div>
+<h3>C++ option pricer</h3>
+<p class="sum">European and perpetual American options in C++20, with exact and finite-difference Greeks.</p>
+<div class="result">58 of 58 checks pass against reference prices, Greeks and parity</div>
+<div class="skillrow"><span>Methods</span><div class="chips"><span class="chip m">Black-Scholes</span><span class="chip m">Greeks</span><span class="chip m">Put-call parity</span><span class="chip m">Finite differences</span></div></div>
+<div class="skillrow"><span>Tools</span><div class="chips"><span class="chip">C++20</span><span class="chip">Boost.Math</span><span class="chip">Visual Studio</span></div></div>
+<div class="cta">Read the project →</div>
+</div>
+</a>
 <a class="card" href="/quantitative-finance/geometry-of-risk/">
 <div class="thumb"><img class="" src="./assets/fig/gor/2_minimum_spanning_tree.png" alt="Minimum spanning tree linking nine global asset classes" loading="lazy"></div>
 <div class="body">
@@ -72,30 +96,6 @@ title: Youness Yachruti · Quantitative research and data science
 <div class="result">F1 0.959 Rio · 0.690 Santiago · 0.58 Freetown (unseen)</div>
 <div class="skillrow"><span>Methods</span><div class="chips"><span class="chip m">Random Forest</span><span class="chip m">XGBoost</span><span class="chip m">Feature engineering</span><span class="chip m">Transfer learning</span></div></div>
 <div class="skillrow"><span>Tools</span><div class="chips"><span class="chip">scikit-learn</span><span class="chip">xarray</span><span class="chip">geopandas</span><span class="chip">Fabric</span></div></div>
-<div class="cta">Read the project →</div>
-</div>
-</a>
-<a class="card" href="/projects/labor-analytics">
-<div class="thumb"><img class="cover" src="./assets/fig/labor/1_department_manager.png" alt="Department manager page of the Power BI dashboard, with names replaced by codes" loading="lazy"></div>
-<div class="body">
-<div class="kind">Hult MSc coursework · BI and audit</div>
-<h3>Marriott labour analytics & audit</h3>
-<p class="sum">A Power BI suite for labour cost and compliance, then a Python audit of every measure.</p>
-<div class="result">Overtime's share of pay corrected from 47.4% to 4.4%</div>
-<div class="skillrow"><span>Methods</span><div class="chips"><span class="chip m">Star schema</span><span class="chip m">DAX</span><span class="chip m">Measure audit</span><span class="chip m">Pseudonymisation</span></div></div>
-<div class="skillrow"><span>Tools</span><div class="chips"><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">pandas</span></div></div>
-<div class="cta">Read the project →</div>
-</div>
-</a>
-<a class="card" href="/projects/cpi-forecasting">
-<div class="thumb"><img class="cover" src="./assets/fig/cpi/mse_vs_benchmarks.png" alt="Test error of each model compared with naive benchmarks" loading="lazy"></div>
-<div class="body">
-<div class="kind">Baruch Pre-MFE coursework</div>
-<h3>CPI inflation forecasting</h3>
-<p class="sum">Forecasts monthly US CPI from 28 macro features, and shows what removing look-ahead leakage does.</p>
-<div class="result">Lasso test R² 0.394 → −0.199 once the leak is fixed</div>
-<div class="skillrow"><span>Methods</span><div class="chips"><span class="chip m">Lasso</span><span class="chip m">Ridge</span><span class="chip m">Time-series CV</span><span class="chip m">Bootstrap</span></div></div>
-<div class="skillrow"><span>Tools</span><div class="chips"><span class="chip">scikit-learn</span><span class="chip">pandas</span><span class="chip">FRED</span></div></div>
 <div class="cta">Read the project →</div>
 </div>
 </a>
