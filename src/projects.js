@@ -12,7 +12,7 @@ export const topics = [
        summary: "A four-layer framework that flags systemic stress across 9 global asset classes."},
       {title: "Regime-conditional leveraged-ETF strategy", href: "/projects/summr-strategy", kind: "Professional work · Summr Capital",
        summary: "A weekly strategy that holds leveraged exposure only when a regime read favours it."},
-      {title: "C++ option pricer", href: "/projects/cpp-option-pricer", kind: "QuantNet / Baruch C++ certificate",
+      {title: "C++ option pricer", href: "/projects/cpp-option-pricer", kind: "Baruch C++ certificate · Distinction",
        summary: "European and perpetual American options in C++20, with Greeks, parity and 58 passing checks."}
     ]
   },

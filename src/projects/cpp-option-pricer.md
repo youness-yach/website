@@ -4,7 +4,7 @@ title: C++ option pricer
 
 <header class="proj-head">
 <a class="back" href="/work">← All projects</a>
-<p class="eyebrow">QuantNet / Baruch C++ certificate · Level 9 · 2026</p>
+<p class="eyebrow">Baruch C++ certificate, completed with Distinction · Level 9 · 2026</p>
 <h1>C++ option pricer</h1>
 <p class="lead">An object-oriented pricer in C++20 for European options under generalised Black-Scholes and for perpetual American options, with exact and finite-difference Greeks, put-call parity, mesh arrays and a matrix pricer. A single test program checks every result against reference values.</p>
 <div class="skills">

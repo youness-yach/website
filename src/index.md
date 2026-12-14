@@ -6,7 +6,7 @@ title: Youness Yachruti · Quantitative research and data science
 <div class="hero-text">
 <p class="eyebrow">Quantitative research · Data science · Trading</p>
 <h1>Youness Yachruti</h1>
-<p class="lead">Quantitative researcher and data scientist. I build systematic trading and risk models in Python, I'm developing my C++ for quantitative work, and I publish the research behind them.</p>
+<p class="lead">Quantitative researcher and data scientist. I build systematic trading and risk models in Python, pricing tools in C++, and I publish the research behind them.</p>
 <p class="meta">Casablanca, Morocco · open to relocation</p>
 <div class="btns">
 <a class="btn primary" href="https://www.linkedin.com/in/youness-yachruti/">LinkedIn</a>
@@ -36,6 +36,7 @@ title: Youness Yachruti · Quantitative research and data science
 <div class="item"><b>Python</b>pandas, NumPy, scikit-learn, statsmodels, XGBoost</div>
 <div class="item"><b>Quant methods</b>Time series, HMM regimes, PCA, Granger causality, tail risk</div>
 <div class="item"><b>Machine learning</b>Tree ensembles, regularised regression, time-aware validation</div>
+<div class="item"><b>C++</b>C++20, object-oriented design, templates, STL, Boost</div>
 <div class="item"><b>Data</b>SQL (MySQL, Snowflake), Power BI, DAX, Git</div>
 </div>
 <div>
@@ -43,7 +44,7 @@ title: Youness Yachruti · Quantitative research and data science
 <div class="item"><b>Working paper, SSRN</b>The Geometry of Risk · 2026</div>
 <div class="item"><b>Published equity research</b>Visa, on Seeking Alpha</div>
 <div class="item"><b>FINRA SIE</b>Securities Industry Essentials</div>
-<div class="item"><b>C++ for Financial Engineering</b>QuantNet · in progress</div>
+<div class="item"><b>C++ Programming for Financial Engineering</b>Baruch College MFE Program · Distinction · 2026</div>
 <div class="item"><b>Languages</b>English, French</div>
 </div>
 </section>
@@ -66,7 +67,7 @@ title: Youness Yachruti · Quantitative research and data science
 <a class="card" href="/projects/cpp-option-pricer">
 <div class="thumb"><img class="" src="./assets/fig/cpp/call_put_mesh.png" alt="European call and put prices over a mesh of spot prices" loading="lazy"></div>
 <div class="body">
-<div class="kind">QuantNet / Baruch C++ certificate</div>
+<div class="kind">Baruch C++ certificate · Distinction</div>
 <h3>C++ option pricer</h3>
 <p class="sum">European and perpetual American options in C++20, with exact and finite-difference Greeks.</p>
 <div class="result">58 of 58 checks pass against reference prices, Greeks and parity</div>

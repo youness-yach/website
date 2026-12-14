@@ -7,7 +7,7 @@ title: About
 <p class="eyebrow">About</p>
 <h1>Youness Yachruti</h1>
 <p class="lead" style="margin-top:18px">I came to quantitative finance through trading. I traded FX on a funded account before I wrote my first backtest, and that order shaped how I work: form a view, then test whether it survives the data.</p>
-<p style="margin-top:16px;max-width:62ch">Today I design and test systematic strategies, develop my C++ for quantitative work, and publish independent research on systemic risk. I'm based in Casablanca and open to relocation. I work in English and French.</p>
+<p style="margin-top:16px;max-width:62ch">Today I design and test systematic strategies, build pricing tools in C++, and publish independent research on systemic risk. I'm based in Casablanca and open to relocation. I work in English and French.</p>
 <div class="btns" style="margin-top:8px">
 <a class="btn primary" href="https://www.linkedin.com/in/youness-yachruti/">LinkedIn</a>
 <a class="btn" href="https://github.com/youness-yach">GitHub</a>
@@ -32,6 +32,7 @@ title: About
 <div class="timeline">
 <div class="row"><div class="when">2026</div><div class="what"><b>MSc Business Analytics · Hult International Business School</b><span>Statistics, machine learning, SQL and data extraction, Python and R, optimisation.</span></div></div>
 <div class="row"><div class="when">2026</div><div class="what"><b>Pre-MFE, Machine Learning with Financial Applications · Baruch College, CUNY</b><span>Certification exam passed with Distinction, 98/100. Credit-risk classification, asset pricing, portfolio optimisation, regime prediction.</span></div></div>
+<div class="row"><div class="when">2026</div><div class="what"><b>C++ Programming for Financial Engineering · Baruch College, CUNY</b><span>Certificate completed with Distinction, December 2026. Offered by the Baruch MFE Program with Datasim Education through QuantNet. Object-oriented design, templates, the STL and Boost, applied to option pricing and numerical methods.</span></div></div>
 <div class="row"><div class="when">2025</div><div class="what"><b>MSc Entrepreneurship &amp; Innovation · Hult International Business School, Dubai</b><span>Building, pitching and financing a business.</span></div></div>
 <div class="row"><div class="when">2021 to 2024</div><div class="what"><b>Business Engineering · ESTA, Belfort, France</b><span>180 ECTS (three of five years), GPA 3.7/4.0. Applied mathematics, sciences, programming, accounting and finance.</span></div></div>
 </div>
@@ -43,6 +44,6 @@ title: About
 
 ## Certifications
 
-FINRA SIE · C++ Programming for Financial Engineering, QuantNet (in progress) · Bloomberg Market Concepts
+FINRA SIE · C++ Programming for Financial Engineering, Baruch College (with Distinction, 2026) · Bloomberg Market Concepts
 
 </div>
